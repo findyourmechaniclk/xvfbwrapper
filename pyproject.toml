@@ -52,7 +52,7 @@ test = [
 ]
 type = [
     "mypy==2.4.1",
-    "types-psutil==7.2.2.20261122",
+    "types-psutil==7.2.2.20261206",
 ]
 validate = [
     "validate-pyproject[all]==0.27",
